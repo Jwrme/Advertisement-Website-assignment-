@@ -1013,7 +1013,7 @@ const UniHome = () => {
             <div className="modal-header">
               <div className="modal-logo">
                 <span className="modal-logo-icon">ᗺ</span>
-                <span className="modal-logo-text">dormy</span>
+                <span className="modal-logo-text">UniLiving</span>
               </div>
               <button className="close-btn" onClick={handleCloseRegisterModal}>
                 <X size={20} />
